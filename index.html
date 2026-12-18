@@ -27,20 +27,15 @@ nav{position:fixed;inset:0 0 auto;z-index:2000;background:rgba(7,17,29,.91);back
 @media(max-width:680px){section{padding:72px 0}.hero{padding:125px 0 105px;min-height:auto}h1{font-size:3.55rem;letter-spacing:-3px}.metric-grid,.grid3,.impact-grid,.portfolio-grid,.skill-grid,.domain-grid,.edu-grid,.cert-grid,.outcomes{grid-template-columns:1fr}.metric{border-right:0;border-bottom:1px solid var(--line)}.strengths{grid-template-columns:1fr}.exp-summary{grid-template-columns:1fr;text-align:center}.exp-num{border-right:0;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:18px}.portrait-img{height:475px}.entry{padding-left:48px}.program-head,.program-body{padding:25px 22px}.edu-tile{grid-template-columns:1fr}.edu-visual{width:115px;height:115px}.contact{padding:48px 20px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition-duration:.01ms!important}}
 
-/* =========================================================
-   REFINED FLAT BRAND TREATMENT
-   No shadow boxes around logos; logos sit on clean brand rails.
-========================================================= */
+/* REFINED FLAT BRAND TREATMENT */
 .quote-card{align-items:flex-start;padding:20px 24px;border:1px solid rgba(255,255,255,.18);box-shadow:none;background:rgba(5,15,25,.94)}
 .quote-open{flex:0 0 auto}.quote-close{align-self:flex-end;flex:0 0 auto;font-size:2.45rem;line-height:.55;margin-left:auto;margin-bottom:-2px}
 .quote-text{padding-top:2px}
-
 .company-ribbon{gap:12px;padding:7px 12px 7px 7px;border:1px solid var(--line);border-radius:999px;background:#f8fafc}
 .logo-orbit{width:76px;height:44px;border:0;border-radius:999px;background:#fff;box-shadow:none;overflow:hidden}
 .logo-orbit:before{display:none}
 .logo-orbit img{max-width:58px;max-height:29px;object-fit:contain}
 .company-name{padding-right:2px}
-
 .edu-tile{box-shadow:none;border:1px solid var(--line);background:linear-gradient(135deg,#fff 0 72%,#f7f9fb)}
 .edu-tile:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--red),#ff8585)}
 .edu-tile:hover{box-shadow:none;border-color:#cfd8e1;transform:translateY(-5px)}
@@ -48,7 +43,6 @@ nav{position:fixed;inset:0 0 auto;z-index:2000;background:rgba(7,17,29,.91);back
 .edu-visual:before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:linear-gradient(180deg,var(--red),#ff8a8a)}
 .edu-visual:after{display:none}
 .edu-visual img{max-width:96px;max-height:78px;filter:none}
-
 .cert{min-height:300px;box-shadow:none;border:1px solid var(--line);background:#fff;padding:0 24px 25px}
 .cert:hover{box-shadow:none;border-color:#cfd8e1;transform:translateY(-5px)}
 .cert-brand-stage{height:142px;margin:0 -24px 23px;border-radius:21px 21px 0 0;background:linear-gradient(135deg,#f8fafc,#eef3f7);box-shadow:none;border-bottom:1px solid var(--line);overflow:hidden}
@@ -57,10 +51,8 @@ nav{position:fixed;inset:0 0 auto;z-index:2000;background:rgba(7,17,29,.91);back
 .cert-brand-stage img{max-width:145px;max-height:82px;filter:none}
 .cert:hover img{transform:scale(1.035)}
 .cert:after{display:none}
-
 @media(max-width:900px){.company-ribbon{width:max-content;max-width:100%}}
 @media(max-width:680px){.quote-card{padding:17px 18px}.quote-close{font-size:2.1rem}.edu-visual{width:112px;height:98px}}
-
 
 /* PUBLIC PROJECT REFERENCES */
 .project-references{padding:72px 0 62px;background:#09131e;color:#fff;border-top:1px solid rgba(255,255,255,.08)}.project-references .kicker{color:#ff6f6f}.project-references h2{max-width:760px;margin:0 0 10px;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2}.ref-intro{max-width:800px;color:#9fb0bf;font-size:.9rem;margin-bottom:30px}.reference-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reference-link{min-height:86px;padding:16px 17px;display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid rgba(255,255,255,.1);border-radius:13px;background:rgba(255,255,255,.035);transition:background .22s ease,border-color .22s ease,transform .22s ease}.reference-link:hover{transform:translateY(-3px);background:rgba(255,255,255,.065);border-color:rgba(255,94,94,.45)}.reference-copy{min-width:0}.reference-copy strong{display:block;color:#fff;font-size:.87rem;line-height:1.3;margin-bottom:4px}.reference-copy span{color:#8598a8;font-size:.7rem;text-transform:uppercase;letter-spacing:.65px}.reference-arrow{width:31px;height:31px;flex:0 0 auto;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.16);color:#ff7777;font-size:1rem}.site-footer{padding:23px 20px;background:#06101a;color:#8796a6;text-align:center;font-size:.79rem;border-top:1px solid rgba(255,255,255,.06)}@media(max-width:950px){.reference-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.reference-grid{grid-template-columns:1fr}.project-references{padding:58px 0 50px}}
@@ -68,27 +60,634 @@ nav{position:fixed;inset:0 0 auto;z-index:2000;background:rgba(7,17,29,.91);back
 </head>
 <body>
 <div class="progress" id="progress"></div>
-<nav id="nav"><div class="container nav"><a class="brand" href="#home">HS<span>.</span></a><button class="menu" id="menu" aria-label="Open navigation">☰</button><ul class="navlinks" id="navlinks"><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#experience">Experience</a></li><li><a href="#programs">Programs</a></li><li><a href="#impact">Impact</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
-<header class="hero" id="home"><div class="container hero-grid"><div><div class="eyebrow">Enterprise Technology & Agile Delivery</div><h1>Hemant<br>Sharma</h1><div class="role">Technical Project Manager | Agile Delivery Lead | SAFe Agilist | Certified Scrum Master</div><p class="hero-copy"><strong>Enterprise Technical Program and Agile Delivery Leader</strong> with 8+ years of experience <em>driving transformation</em> across telecom OSS/BSS, CRM, CPQ, billing and mediation ecosystems. Proven experience orchestrating cross-functional teams, governing high-volume data migration and delivering controlled change across complex multi-system architectures.</p><div class="actions"><a class="btn primary" href="#experience">Explore Experience</a><a class="btn outline" href="Hemant_Sharma_Agile_Project_Manager_CSM_SAFe_8+Years.docx" download>Download Resume</a><a class="btn outline" href="https://www.linkedin.com/in/ihemantsharma/" target="_blank" rel="noopener">LinkedIn</a></div></div><div class="portrait"><div class="portrait-frame"><img class="portrait-img" src="profile.jpg" alt="Professional profile photograph"></div><div class="quote-card"><span class="quote-mark quote-open">“</span><span class="quote-text">Transform complexity. <strong>Accelerate delivery.</strong> Create measurable impact.</span><span class="quote-mark quote-close">”</span></div></div></div></header>
-<div class="metrics"><div class="container metric-grid"><div class="metric"><div class="metric-icon">◷</div><strong class="counter" data-target="8" data-suffix="+">8+</strong><span>Years of Leadership & Delivery</span></div><div class="metric"><div class="metric-icon">↗</div><strong class="counter" data-target="15" data-suffix="+">15+</strong><span>Enterprise Transformation Programs</span></div><div class="metric"><div class="metric-icon">◉</div><strong class="counter" data-target="500" data-suffix="M+">500M+</strong><span>Records Reconciled & Validated</span></div><div class="metric"><div class="metric-icon">✓</div><strong class="counter" data-target="200" data-suffix="+">200+</strong><span>Complex Transformation Scenarios</span></div></div></div>
-<section id="about"><div class="container"><div class="section-head"><div class="kicker">About Me</div><h2>Technology depth combined with enterprise delivery leadership.</h2><p>Connecting business strategy, technical architecture, engineering delivery and quality governance.</p></div><div class="about-grid"><div class="about-copy"><p>I am an <strong>Enterprise Technical Program and Agile Delivery professional</strong> with experience delivering telecom OSS/BSS, CRM, CPQ, mediation and billing-modernisation initiatives.</p><p>My experience combines <strong>technical execution with strategic business alignment</strong>, including PI Planning, sprint governance, stakeholder communication, dependency management and value-driven roadmap execution.</p><p>I have supported enterprise data migration, reconciliation and validation at substantial scale, while improving release confidence through automation, structured governance and reusable frameworks.</p><p>My delivery approach focuses on orchestrating cross-functional teams, accelerating decisions and transforming complex delivery challenges into measurable outcomes.</p></div><div class="strengths"><div class="strength">Enterprise Program Delivery</div><div class="strength">Agile Transformation</div><div class="strength">Telecom OSS/BSS</div><div class="strength">Billing & Mediation</div><div class="strength">Data Migration</div><div class="strength">Automation Strategy</div><div class="strength">Stakeholder Governance</div><div class="strength">PI Planning</div><div class="strength">Cross-Team Leadership</div><div class="strength">Risk Management</div><div class="strength">Release Governance</div><div class="strength">AI-Enabled Delivery</div></div></div></div></section>
-<section id="expertise"><div class="container"><div class="section-head"><div class="kicker">Core Expertise</div><h2>Enterprise delivery capabilities</h2><p>Agile leadership, technical governance, automation and telecom-domain expertise.</p></div><div class="grid3"><article class="cap"><div class="cap-no">01</div><h3>Agile Coaching & Scrum Facilitation</h3></article><article class="cap"><div class="cap-no">02</div><h3>PI Planning & Program Increment Execution</h3></article><article class="cap"><div class="cap-no">03</div><h3>Cross-Functional Delivery Governance</h3></article><article class="cap"><div class="cap-no">04</div><h3>Stakeholder & Executive Communication</h3></article><article class="cap"><div class="cap-no">05</div><h3>Risk & Dependency Management</h3></article><article class="cap"><div class="cap-no">06</div><h3>Enterprise Roadmap Alignment</h3></article><article class="cap"><div class="cap-no">07</div><h3>Telecom OSS/BSS Transformation</h3></article><article class="cap"><div class="cap-no">08</div><h3>System Integration & Data Migration</h3></article><article class="cap"><div class="cap-no">09</div><h3>DevOps & CI/CD Enablement</h3></article><article class="cap"><div class="cap-no">10</div><h3>Process Optimisation & Automation</h3></article><article class="cap"><div class="cap-no">11</div><h3>Multi-Team Delivery Orchestration</h3></article><article class="cap"><div class="cap-no">12</div><h3>Value-Driven Delivery Management</h3></article></div></div></section>
-<section id="experience"><div class="container"><div class="section-head"><div class="kicker">Career Journey</div><h2>Professional Experience</h2><p>Progressive leadership across enterprise telecom transformation, quality engineering, Agile delivery, billing modernisation and data migration.</p></div><div class="exp-summary"><div class="exp-num"><strong>8+</strong><span>Total Years of Experience</span></div><div class="exp-copy"><h3>From Quality Engineering to Enterprise Delivery Leadership</h3><p>Career progression across software quality, Salesforce and CPQ transformation, billing migration, SIT governance, Scrum facilitation and enterprise program delivery.</p></div></div><div class="timeline">
-<article class="entry"><div class="dot"></div><div class="entry-card"><div class="date">JUL 2024 – PRESENT</div><h3>Project Manager & Scrum Master</h3><div class="company-ribbon"><div class="logo-orbit"><img src="vois_logo.jpg" alt="VOIS logo"></div><div class="company-name">VOIS</div></div><p>Lead Agile transformation initiatives, orchestrate cross-functional execution and strengthen delivery governance. Drive predictability, dependency management, transparent reporting and business alignment.</p><div class="badge">LEADERSHIP • TRANSFORMATION • AGILE GOVERNANCE</div></div></article><article class="entry"><div class="dot"></div><div class="entry-card"><div class="date">JAN 2022 – JUL 2024</div><h3>Deputy Manager</h3><div class="company-ribbon"><div class="logo-orbit"><img src="vois_logo.jpg" alt="VOIS logo"></div><div class="company-name">VOIS</div></div><p>Defined quality governance and led large-scale billing-validation initiatives. Coordinated integration validation, defect governance, migration assurance and release readiness.</p><div class="badge">QA GOVERNANCE • BILLING VALIDATION • ASSURANCE</div></div></article><article class="entry"><div class="dot"></div><div class="entry-card"><div class="date">AUG 2020 – DEC 2021</div><h3>Assistant Manager</h3><div class="company-ribbon"><div class="logo-orbit"><img src="vois_logo.jpg" alt="VOIS logo"></div><div class="company-name">VOIS</div></div><p>Delivered Salesforce, CPQ and automation-led quality initiatives. Promoted Shift-Left practices, early validation, defect prevention and stronger release stability.</p><div class="badge">SALESFORCE • CPQ • AUTOMATION • SHIFT-LEFT</div></div></article><article class="entry"><div class="dot"></div><div class="entry-card"><div class="date">OCT 2018 – AUG 2020</div><h3>Senior Software Test Engineer</h3><div class="company-ribbon"><div class="logo-orbit"><img src="Skyonn.jpg" alt="Skyonn logo"></div><div class="company-name">Skyonn</div></div><p>Delivered end-to-end quality assurance, integration validation and system testing across enterprise technology programs, strengthening production readiness and release confidence.</p><div class="badge">END-TO-END QA • VALIDATION • RELEASE CONFIDENCE</div></div></article></div></div></section>
-<section id="programs"><div class="container"><div class="section-head"><div class="kicker">Major Programs</div><h2>Milestone delivery leadership</h2><p>Complex telecom transformation combining Agile governance, integration, migration, automation and release assurance.</p></div>
-<article class="program"><div class="program-head"><small>JUNE 2024 – PRESENT</small><h3>Mobile Interconnect Billing Upgrade</h3><p>Technical Scrum Master / Delivery Lead</p></div><div class="program-body"><h4>Enterprise Components</h4><div class="chips"><span class="chip">SMART Term Mediation</span><span class="chip">CSGI Mediation</span><span class="chip">EDW</span><span class="chip">FINCA</span><span class="chip">DCM</span><span class="chip">MFT</span><span class="chip">Network</span><span class="chip">RAID</span><span class="chip">FH</span></div><ul><li>Drive end-to-end Agile execution across billing, mediation, data and integration teams.</li><li>Lead PI ceremonies, sprint orchestration and delivery alignment against business milestones.</li><li>Govern cross-system dependencies and delivery risks.</li><li>Strengthen billing accuracy through structured validation and technical governance.</li><li>Enable CI/CD alignment and automation-driven quality gates.</li><li>Facilitate stakeholder demonstrations, reviews and executive communication.</li></ul><div class="outcomes"><div class="outcome"><strong>Agile Governance</strong><span>PI Planning, Sprints & Reviews</span></div><div class="outcome"><strong>Multi-System</strong><span>Billing, Mediation, Data & Finance</span></div><div class="outcome"><strong>Quality Gates</strong><span>Automation & Release Confidence</span></div></div></div></article>
-<article class="program"><div class="program-head"><small>MARCH 2023 – JUNE 2024</small><h3>Fixed Telecom Billing Decommission</h3><p>SIT Project Manager / Delivery Manager</p></div><div class="program-body"><h4>Enterprise Components</h4><div class="chips"><span class="chip">CSGI WBMS</span><span class="chip">SSBS</span><span class="chip">FH</span><span class="chip">DCM</span><span class="chip">MFT</span><span class="chip">Fixed MZ</span><span class="chip">Network</span></div><ul><li>Led multi-team integration testing and release governance.</li><li>Owned defect governance, root-cause coordination and cross-team resolution.</li><li>Contributed to PI Planning and program-roadmap alignment.</li><li>Designed and implemented the DIM Automation Tool.</li><li>Improved reconciliation accuracy, predictability and stakeholder confidence.</li><li>Strengthened release governance, auditability and production readiness.</li></ul><div class="outcomes"><div class="outcome"><strong>500M+</strong><span>Records Reconciled</span></div><div class="outcome"><strong>5 Days → 5 Hours</strong><span>Validation Cycle Optimised</span></div><div class="outcome"><strong>Higher Confidence</strong><span>Accuracy & Predictability</span></div></div></div></article></div></section>
-<section id="impact"><div class="container"><div class="section-head"><div class="kicker">Measured Impact</div><h2>Achievements that demonstrate value</h2><p>Outcomes across transformation, automation, migration and Agile execution.</p></div><div class="impact-grid"><article class="impact"><strong>500M+ Records</strong><p>Supported large-scale interconnect-billing migration and reconciliation.</p></article><article class="impact"><strong>200+ Scenarios</strong><p>Enabled broad transformation coverage across Fixed and Mobile Interconnect.</p></article><article class="impact"><strong>5 Days → 5 Hours</strong><p>Accelerated manual validation through DIM Tool automation.</p></article><article class="impact"><strong>Reusable Automation</strong><p>Designed reusable migration and validation frameworks.</p></article><article class="impact"><strong>Top Talent</strong><p>Recognised for migration and billing transformation contributions.</p></article><article class="impact"><strong>Vodafone Star Award</strong><p>Recognised for collaboration and delivery excellence.</p></article><article class="impact"><strong>Agile Maturity</strong><p>Strengthened delivery through planning, sprint governance and reporting.</p></article><article class="impact"><strong>Shift-Left Champion</strong><p>Promoted early defect detection in Salesforce CPQ testing.</p></article></div></div></section>
-<section id="portfolio"><div class="container"><div class="section-head"><div class="kicker">Transformation Portfolio</div><h2>15+ Enterprise Telecom Programs</h2><p>Programs spanning billing, mediation, CRM, CPQ, infrastructure, product, network and IoT.</p></div><div class="portfolio-grid"><article class="portfolio" data-number="01"><h3>Billing & Mediation Modernisation</h3><div class="tags"><span class="tag">Kenan Billing Upgrade</span><span class="tag">NMR Architecture Upgrade</span><span class="tag">A2 Soft Mediation Switch</span><span class="tag">SSBS Decommissioning</span><span class="tag">MZ Upgrade</span><span class="tag">iView Upgrade</span></div><p>Migration, integration validation, governance and release assurance.</p></article><article class="portfolio" data-number="02"><h3>Cloud & Infrastructure Migration</h3><div class="tags"><span class="tag">iView SFTP to S3</span><span class="tag">Oracle iView Upgrade</span></div><p>Legacy modernisation through structured migration and integration validation.</p></article><article class="portfolio" data-number="03"><h3>Product & Revenue Programs</h3><div class="tags"><span class="tag">Vodafone Flex</span><span class="tag">Vodafone Red Bundles</span><span class="tag">IoT Reseller Platform</span><span class="tag">Device as a Service</span></div><p>Enterprise initiatives spanning voice, data, device and IoT services.</p></article><article class="portfolio" data-number="04"><h3>Network & IoT Programs</h3><div class="tags"><span class="tag">Apollo Submarine Cable</span><span class="tag">NB-IoT</span><span class="tag">LTE-M</span><span class="tag">LPWA</span></div><p>Integrated network, CRM and billing validation for rollout readiness.</p></article><article class="portfolio" data-number="05"><h3>CRM & CPQ Implementations</h3><div class="tags"><span class="tag">Salesforce CRM</span><span class="tag">Salesforce CPQ</span><span class="tag">Oracle CPQ</span><span class="tag">Voice Bundling</span><span class="tag">Data Bundling</span></div><p>Pricing configuration, validation, revenue alignment and release execution.</p></article></div></div></section>
-<section id="skills"><div class="container"><div class="section-head"><div class="kicker">Technology</div><h2>Technical & Delivery Skills</h2></div><div class="skill-grid"><article class="skill"><h3>Enterprise Platforms</h3><div class="tags"><span class="tag">Telecom OSS/BSS</span><span class="tag">Amdocs BSS/OSS</span><span class="tag">Amdocs CRM</span><span class="tag">Salesforce CRM</span><span class="tag">Salesforce CPQ</span><span class="tag">Oracle CPQ</span><span class="tag">Kenan FX</span><span class="tag">CSGI WBMS</span><span class="tag">CSGI Mediation</span><span class="tag">iBill</span><span class="tag">iView</span><span class="tag">Cramer</span><span class="tag">ServiceNow</span></div></article><article class="skill"><h3>Program & Agile Delivery</h3><div class="tags"><span class="tag">Agile Delivery</span><span class="tag">Scrum</span><span class="tag">SAFe</span><span class="tag">PI Planning</span><span class="tag">Release Governance</span><span class="tag">Capacity Planning</span><span class="tag">Risk Management</span><span class="tag">Stakeholder Management</span><span class="tag">Jira</span><span class="tag">HP ALM</span></div></article><article class="skill"><h3>Data, Analytics & Automation</h3><div class="tags"><span class="tag">Oracle SQL</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">ETL / ELT Validation</span><span class="tag">Reconciliation</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Data Migration</span></div></article><article class="skill"><h3>Technical Foundations</h3><div class="tags"><span class="tag">Python</span><span class="tag">Linux</span><span class="tag">Unix Shell Scripting</span><span class="tag">REST APIs</span><span class="tag">SOAP APIs</span><span class="tag">Git</span><span class="tag">CI/CD</span><span class="tag">System Integration</span></div></article><article class="skill"><h3>AI-Enabled Delivery</h3><div class="tags"><span class="tag">Generative AI</span><span class="tag">Knowledge-Grounded Agents</span><span class="tag">Delivery Optimisation</span><span class="tag">Automation Frameworks</span><span class="tag">Validation Efficiency</span></div></article></div></div></section>
-<section id="domain"><div class="container"><div class="section-head"><div class="kicker">Domain Knowledge</div><h2>Telecom Architecture & Business Flow</h2></div><div class="domain-grid"><article class="domain"><h3>OSS/BSS Architecture</h3><p>Amdocs Unified BSS/OSS, Amdocs CRM, Salesforce CRM, Cramer and ServiceNow.</p></article><article class="domain"><h3>Billing, Mediation & Rating</h3><p>CSGI Mediation and Charging, Kenan FX Billing, Amdocs Billing and iView.</p></article><article class="domain"><h3>Products & Network Ecosystem</h3><p>IP Voice, Fixed and Mobile Connectivity, IoT, FTTH/FTTN, SD-WAN and submarine-cable networks.</p></article><article class="domain"><h3>End-to-End Flow</h3><p>Order Capture → Mediation → Rating → Billing → Reconciliation → Invoicing.</p></article></div></div></section>
-<section id="education"><div class="container"><div class="section-head"><div class="kicker">Academic Foundation</div><h2>Education</h2><p>Academic development spanning Computer Science and advanced Data Science.</p></div><div class="edu-grid"><article class="edu-tile"><div class="edu-visual"><img src="Caltech.jpg" alt="Caltech logo"></div><div class="edu-copy"><div class="edu-label">Postgraduate Education</div><h3>Post Graduate Program in Data Science</h3><h4>Caltech</h4><p>2023 – 2024</p></div></article><article class="edu-tile"><div class="edu-visual"><img src="bvpcoe_logo.jpg" alt="Bharati Vidyapeeth College of Engineering logo"></div><div class="edu-copy"><div class="edu-label">Engineering</div><h3>Bachelor of Technology in Computer Science</h3><h4>Bharati Vidyapeeth College of Engineering, Pune</h4><p>First Class with Distinction</p></div></article></div></div></section>
-<section id="certifications"><div class="container"><div class="section-head"><div class="kicker">Professional Development</div><h2>Professional Certifications</h2><p>Credentials across Agile leadership, scaled delivery, software quality, process optimisation and data science.</p></div><div class="cert-grid"><article class="cert"><div class="cert-brand-stage"><img src="scrum_alliance_logo_CSM.jpg" alt="Scrum Alliance logo"></div><div class="cert-type">Agile Leadership</div><h3>Certified ScrumMaster®</h3><p>Scrum Alliance</p></article><article class="cert"><div class="cert-brand-stage"><img src="scaled_agile_SAFE.jpg" alt="Scaled Agile logo"></div><div class="cert-type">Scaled Agile</div><h3>SAFe 6 Agilist</h3><p>Scaled Agile</p></article><article class="cert"><div class="cert-brand-stage"><img src="istqb_logo.jpg" alt="ISTQB logo"></div><div class="cert-type">Software Quality</div><h3>ISTQB Certified Tester</h3><p>ISTQB</p></article><article class="cert"><div class="cert-brand-stage"><img src="celonis_logo.jpg" alt="Celonis logo"></div><div class="cert-type">Process Optimisation</div><h3>Process Management Foundations</h3><p>Celonis</p></article><article class="cert"><div class="cert-brand-stage"><img src="ibm_Python for Data Science.jpg" alt="IBM Python for Data Science logo"></div><div class="cert-type">Data & Technology</div><h3>Python for Data Science</h3><p>IBM</p></article></div></div></section>
-<section id="contact"><div class="container"><div class="contact"><div class="kicker">Let's Connect</div><h2>Delivering transformation through technology, automation and Agile.</h2><p>Technical Project Management • Enterprise Transformation • Agile Delivery • Telecom OSS/BSS • Billing & Mediation • Data Migration • Automation • AI-Enabled Delivery</p><div class="actions"><a class="btn primary" href="mailto:hemantkrshrma@gmail.com">Email Me</a><a class="btn outline" href="https://www.linkedin.com/in/ihemantsharma/" target="_blank" rel="noopener">LinkedIn</a><a class="btn outline" href="Hemant_Sharma_Agile_Project_Manager_CSM_SAFe_8+Years.docx" download>Download Resume</a></div></div></div></section>
-<section class="project-references" id="project-references"><div class="container"><div class="kicker">Public Project References</div><h2>External links related to programs and technology domains</h2><p class="ref-intro">Selected public pages related to projects, platforms and product areas included in this portfolio. Each reference opens in a new tab.</p><div class="reference-grid"><a class="reference-link" href="https://www.lightreading.com/finance/vodafone-portugal-picks-kenan" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Kenan Billing Upgrade</strong><span>Industry reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/news/newsroom/products/mobile-recording" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>NMR Architecture Upgrade</strong><span>Vodafone reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.csgi.com/products/network-monetization/mediation-and-activation" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>SSBS Decommissioning</strong><span>CSG reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/business/solutions/by-business-type/carrier-and-infrastructure-provider/submarine-and-terrestrial-cables/apollo" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Apollo Submarine Cable</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.co.uk/business/sme-business/small-business-advice/improve-billing-invoicing" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>iView Upgrade</strong><span>Vodafone UK reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/business/products/mobile-connectivity/managed-and-value-added-services/vodafone-red-flex" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Flex</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/business/products/iot-connectivity" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>IoT Reseller Platform</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://web.vodafone.com.eg/en/vodafone-red1" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Red Bundles</strong><span>Vodafone reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/business/products/mobile-connectivity/tariffs" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Enterprise Bundles</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/business/products/iot-connectivity/iot-global-and-local-sims/lpwa" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Business LPWA</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/business/news-and-insights/white-papers/narrowband-iot-and-lte-machine-type-communications" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Narrowband IoT and LTE</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://www.vodafone.com/business/products/mobile-connectivity/device-as-a-service" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Device as a Service</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a><a class="reference-link" href="https://onenet.vodafone.com/latest/uk/en/content/topics/cf/operator-console/operator-console-crm-integration" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Salesforce & CPQ</strong><span>Vodafone OneNet reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a></div></div></section><footer class="site-footer">© <span id="year"></span> विद्या ददाति विनयं विनयाद् याति पात्रताम्।
- पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम्॥</footer><button class="top" id="top" aria-label="Back to top">↑</button>
+
+<nav id="nav">
+<div class="container nav">
+<a class="brand" href="#home">HS<span>.</span></a>
+<button class="menu" id="menu" aria-label="Open navigation">☰</button>
+<ul class="navlinks" id="navlinks">
+<li><a href="#about">About</a></li>
+<li><a href="#expertise">Expertise</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#programs">Programs</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<div class="container hero-grid">
+<div>
+<div class="eyebrow">Enterprise Technology & Agile Delivery</div>
+<h1>Hemant<br>Sharma</h1>
+<div class="role">Technical Project Manager | Agile Delivery Lead | SAFe Agilist | Certified Scrum Master</div>
+<p class="hero-copy"><strong>Enterprise Technical Program and Agile Delivery Leader</strong> with 8+ years of experience <em>driving transformation</em> across telecom OSS/BSS, CRM, CPQ, billing and mediation ecosystems. Proven experience orchestrating cross-functional teams, governing high-volume data migration and delivering controlled change across complex multi-system architectures.</p>
+
+<div class="actions">
+<a class="btn primary" href="#experience">Explore Experience</a>
+
+<!-- CORRECTED RESUME DOWNLOAD LINK -->
+<a class="btn outline"
+   href="./Hemant_Sharma_Resume.docx"
+   download="Hemant_Sharma_Resume.docx">
+   Download Resume
+</a>
+
+<a class="btn outline" href="https://www.linkedin.com/in/ihemantsharma/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+
+<div class="portrait">
+<div class="portrait-frame">
+<img class="portrait-img" src="profile.jpg" alt="Professional profile photograph">
+</div>
+<div class="quote-card">
+<span class="quote-mark quote-open">“</span>
+<span class="quote-text">Transform complexity. <strong>Accelerate delivery.</strong> Create measurable impact.</span>
+<span class="quote-mark quote-close">”</span>
+</div>
+</div>
+</div>
+</header>
+
+<div class="metrics">
+<div class="container metric-grid">
+<div class="metric"><div class="metric-icon">◷</div><strong class="counter" data-target="8" data-suffix="+">8+</strong><span>Years of Leadership & Delivery</span></div>
+<div class="metric"><div class="metric-icon">↗</div><strong class="counter" data-target="15" data-suffix="+">15+</strong><span>Enterprise Transformation Programs</span></div>
+<div class="metric"><div class="metric-icon">◉</div><strong class="counter" data-target="500" data-suffix="M+">500M+</strong><span>Records Reconciled & Validated</span></div>
+<div class="metric"><div class="metric-icon">✓</div><strong class="counter" data-target="200" data-suffix="+">200+</strong><span>Complex Transformation Scenarios</span></div>
+</div>
+</div>
+
+<section id="about">
+<div class="container">
+<div class="section-head">
+<div class="kicker">About Me</div>
+<h2>Technology depth combined with enterprise delivery leadership.</h2>
+<p>Connecting business strategy, technical architecture, engineering delivery and quality governance.</p>
+</div>
+<div class="about-grid">
+<div class="about-copy">
+<p>I am an <strong>Enterprise Technical Program and Agile Delivery professional</strong> with experience delivering telecom OSS/BSS, CRM, CPQ, mediation and billing-modernisation initiatives.</p>
+<p>My experience combines <strong>technical execution with strategic business alignment</strong>, including PI Planning, sprint governance, stakeholder communication, dependency management and value-driven roadmap execution.</p>
+<p>I have supported enterprise data migration, reconciliation and validation at substantial scale, while improving release confidence through automation, structured governance and reusable frameworks.</p>
+<p>My delivery approach focuses on orchestrating cross-functional teams, accelerating decisions and transforming complex delivery challenges into measurable outcomes.</p>
+</div>
+<div class="strengths">
+<div class="strength">Enterprise Program Delivery</div>
+<div class="strength">Agile Transformation</div>
+<div class="strength">Telecom OSS/BSS</div>
+<div class="strength">Billing & Mediation</div>
+<div class="strength">Data Migration</div>
+<div class="strength">Automation Strategy</div>
+<div class="strength">Stakeholder Governance</div>
+<div class="strength">PI Planning</div>
+<div class="strength">Cross-Team Leadership</div>
+<div class="strength">Risk Management</div>
+<div class="strength">Release Governance</div>
+<div class="strength">AI-Enabled Delivery</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="expertise">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Core Expertise</div>
+<h2>Enterprise delivery capabilities</h2>
+<p>Agile leadership, technical governance, automation and telecom-domain expertise.</p>
+</div>
+<div class="grid3">
+<article class="cap"><div class="cap-no">01</div><h3>Agile Coaching & Scrum Facilitation</h3></article>
+<article class="cap"><div class="cap-no">02</div><h3>PI Planning & Program Increment Execution</h3></article>
+<article class="cap"><div class="cap-no">03</div><h3>Cross-Functional Delivery Governance</h3></article>
+<article class="cap"><div class="cap-no">04</div><h3>Stakeholder & Executive Communication</h3></article>
+<article class="cap"><div class="cap-no">05</div><h3>Risk & Dependency Management</h3></article>
+<article class="cap"><div class="cap-no">06</div><h3>Enterprise Roadmap Alignment</h3></article>
+<article class="cap"><div class="cap-no">07</div><h3>Telecom OSS/BSS Transformation</h3></article>
+<article class="cap"><div class="cap-no">08</div><h3>System Integration & Data Migration</h3></article>
+<article class="cap"><div class="cap-no">09</div><h3>DevOps & CI/CD Enablement</h3></article>
+<article class="cap"><div class="cap-no">10</div><h3>Process Optimisation & Automation</h3></article>
+<article class="cap"><div class="cap-no">11</div><h3>Multi-Team Delivery Orchestration</h3></article>
+<article class="cap"><div class="cap-no">12</div><h3>Value-Driven Delivery Management</h3></article>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Career Journey</div>
+<h2>Professional Experience</h2>
+<p>Progressive leadership across enterprise telecom transformation, quality engineering, Agile delivery, billing modernisation and data migration.</p>
+</div>
+<div class="exp-summary">
+<div class="exp-num"><strong>8+</strong><span>Total Years of Experience</span></div>
+<div class="exp-copy">
+<h3>From Quality Engineering to Enterprise Delivery Leadership</h3>
+<p>Career progression across software quality, Salesforce and CPQ transformation, billing migration, SIT governance, Scrum facilitation and enterprise program delivery.</p>
+</div>
+</div>
+<div class="timeline">
+
+<article class="entry">
+<div class="dot"></div>
+<div class="entry-card">
+<div class="date">JUL 2024 – PRESENT</div>
+<h3>Project Manager & Scrum Master</h3>
+<div class="company-ribbon"><div class="logo-orbit"><img src="vois_logo.jpg" alt="VOIS logo"></div><div class="company-name">VOIS</div></div>
+<p>Lead Agile transformation initiatives, orchestrate cross-functional execution and strengthen delivery governance. Drive predictability, dependency management, transparent reporting and business alignment.</p>
+<div class="badge">LEADERSHIP • TRANSFORMATION • AGILE GOVERNANCE</div>
+</div>
+</article>
+
+<article class="entry">
+<div class="dot"></div>
+<div class="entry-card">
+<div class="date">JAN 2022 – JUL 2024</div>
+<h3>Deputy Manager</h3>
+<div class="company-ribbon"><div class="logo-orbit"><img src="vois_logo.jpg" alt="VOIS logo"></div><div class="company-name">VOIS</div></div>
+<p>Defined quality governance and led large-scale billing-validation initiatives. Coordinated integration validation, defect governance, migration assurance and release readiness.</p>
+<div class="badge">QA GOVERNANCE • BILLING VALIDATION • ASSURANCE</div>
+</div>
+</article>
+
+<article class="entry">
+<div class="dot"></div>
+<div class="entry-card">
+<div class="date">AUG 2020 – DEC 2021</div>
+<h3>Assistant Manager</h3>
+<div class="company-ribbon"><div class="logo-orbit"><img src="vois_logo.jpg" alt="VOIS logo"></div><div class="company-name">VOIS</div></div>
+<p>Delivered Salesforce, CPQ and automation-led quality initiatives. Promoted Shift-Left practices, early validation, defect prevention and stronger release stability.</p>
+<div class="badge">SALESFORCE • CPQ • AUTOMATION • SHIFT-LEFT</div>
+</div>
+</article>
+
+<article class="entry">
+<div class="dot"></div>
+<div class="entry-card">
+<div class="date">OCT 2018 – AUG 2020</div>
+<h3>Senior Software Test Engineer</h3>
+<div class="company-ribbon"><div class="logo-orbit"><img src="Skyonn.jpg" alt="Skyonn logo"></div><div class="company-name">Skyonn</div></div>
+<p>Delivered end-to-end quality assurance, integration validation and system testing across enterprise technology programs, strengthening production readiness and release confidence.</p>
+<div class="badge">END-TO-END QA • VALIDATION • RELEASE CONFIDENCE</div>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="programs">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Major Programs</div>
+<h2>Milestone delivery leadership</h2>
+<p>Complex telecom transformation combining Agile governance, integration, migration, automation and release assurance.</p>
+</div>
+
+<article class="program">
+<div class="program-head">
+<small>JUNE 2024 – PRESENT</small>
+<h3>Mobile Interconnect Billing Upgrade</h3>
+<p>Technical Scrum Master / Delivery Lead</p>
+</div>
+<div class="program-body">
+<h4>Enterprise Components</h4>
+<div class="chips">
+<span class="chip">SMART Term Mediation</span>
+<span class="chip">CSGI Mediation</span>
+<span class="chip">EDW</span>
+<span class="chip">FINCA</span>
+<span class="chip">DCM</span>
+<span class="chip">MFT</span>
+<span class="chip">Network</span>
+<span class="chip">RAID</span>
+<span class="chip">FH</span>
+</div>
+<ul>
+<li>Drive end-to-end Agile execution across billing, mediation, data and integration teams.</li>
+<li>Lead PI ceremonies, sprint orchestration and delivery alignment against business milestones.</li>
+<li>Govern cross-system dependencies and delivery risks.</li>
+<li>Strengthen billing accuracy through structured validation and technical governance.</li>
+<li>Enable CI/CD alignment and automation-driven quality gates.</li>
+<li>Facilitate stakeholder demonstrations, reviews and executive communication.</li>
+</ul>
+<div class="outcomes">
+<div class="outcome"><strong>Agile Governance</strong><span>PI Planning, Sprints & Reviews</span></div>
+<div class="outcome"><strong>Multi-System</strong><span>Billing, Mediation, Data & Finance</span></div>
+<div class="outcome"><strong>Quality Gates</strong><span>Automation & Release Confidence</span></div>
+</div>
+</div>
+</article>
+
+<article class="program">
+<div class="program-head">
+<small>MARCH 2023 – JUNE 2024</small>
+<h3>Fixed Telecom Billing Decommission</h3>
+<p>SIT Project Manager / Delivery Manager</p>
+</div>
+<div class="program-body">
+<h4>Enterprise Components</h4>
+<div class="chips">
+<span class="chip">CSGI WBMS</span>
+<span class="chip">SSBS</span>
+<span class="chip">FH</span>
+<span class="chip">DCM</span>
+<span class="chip">MFT</span>
+<span class="chip">Fixed MZ</span>
+<span class="chip">Network</span>
+</div>
+<ul>
+<li>Led multi-team integration testing and release governance.</li>
+<li>Owned defect governance, root-cause coordination and cross-team resolution.</li>
+<li>Contributed to PI Planning and program-roadmap alignment.</li>
+<li>Designed and implemented the DIM Automation Tool.</li>
+<li>Improved reconciliation accuracy, predictability and stakeholder confidence.</li>
+<li>Strengthened release governance, auditability and production readiness.</li>
+</ul>
+<div class="outcomes">
+<div class="outcome"><strong>500M+</strong><span>Records Reconciled</span></div>
+<div class="outcome"><strong>5 Days → 5 Hours</strong><span>Validation Cycle Optimised</span></div>
+<div class="outcome"><strong>Higher Confidence</strong><span>Accuracy & Predictability</span></div>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="impact">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Measured Impact</div>
+<h2>Achievements that demonstrate value</h2>
+<p>Outcomes across transformation, automation, migration and Agile execution.</p>
+</div>
+<div class="impact-grid">
+<article class="impact"><strong>500M+ Records</strong><p>Supported large-scale interconnect-billing migration and reconciliation.</p></article>
+<article class="impact"><strong>200+ Scenarios</strong><p>Enabled broad transformation coverage across Fixed and Mobile Interconnect.</p></article>
+<article class="impact"><strong>5 Days → 5 Hours</strong><p>Accelerated manual validation through DIM Tool automation.</p></article>
+<article class="impact"><strong>Reusable Automation</strong><p>Designed reusable migration and validation frameworks.</p></article>
+<article class="impact"><strong>Top Talent</strong><p>Recognised for migration and billing transformation contributions.</p></article>
+<article class="impact"><strong>Vodafone Star Award</strong><p>Recognised for collaboration and delivery excellence.</p></article>
+<article class="impact"><strong>Agile Maturity</strong><p>Strengthened delivery through planning, sprint governance and reporting.</p></article>
+<article class="impact"><strong>Shift-Left Champion</strong><p>Promoted early defect detection in Salesforce CPQ testing.</p></article>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Transformation Portfolio</div>
+<h2>15+ Enterprise Telecom Programs</h2>
+<p>Programs spanning billing, mediation, CRM, CPQ, infrastructure, product, network and IoT.</p>
+</div>
+<div class="portfolio-grid">
+
+<article class="portfolio" data-number="01">
+<h3>Billing & Mediation Modernisation</h3>
+<div class="tags">
+<span class="tag">Kenan Billing Upgrade</span>
+<span class="tag">NMR Architecture Upgrade</span>
+<span class="tag">A2 Soft Mediation Switch</span>
+<span class="tag">SSBS Decommissioning</span>
+<span class="tag">MZ Upgrade</span>
+<span class="tag">iView Upgrade</span>
+</div>
+<p>Migration, integration validation, governance and release assurance.</p>
+</article>
+
+<article class="portfolio" data-number="02">
+<h3>Cloud & Infrastructure Migration</h3>
+<div class="tags">
+<span class="tag">iView SFTP to S3</span>
+<span class="tag">Oracle iView Upgrade</span>
+</div>
+<p>Legacy modernisation through structured migration and integration validation.</p>
+</article>
+
+<article class="portfolio" data-number="03">
+<h3>Product & Revenue Programs</h3>
+<div class="tags">
+<span class="tag">Vodafone Flex</span>
+<span class="tag">Vodafone Red Bundles</span>
+<span class="tag">IoT Reseller Platform</span>
+<span class="tag">Device as a Service</span>
+</div>
+<p>Enterprise initiatives spanning voice, data, device and IoT services.</p>
+</article>
+
+<article class="portfolio" data-number="04">
+<h3>Network & IoT Programs</h3>
+<div class="tags">
+<span class="tag">Apollo Submarine Cable</span>
+<span class="tag">NB-IoT</span>
+<span class="tag">LTE-M</span>
+<span class="tag">LPWA</span>
+</div>
+<p>Integrated network, CRM and billing validation for rollout readiness.</p>
+</article>
+
+<article class="portfolio" data-number="05">
+<h3>CRM & CPQ Implementations</h3>
+<div class="tags">
+<span class="tag">Salesforce CRM</span>
+<span class="tag">Salesforce CPQ</span>
+<span class="tag">Oracle CPQ</span>
+<span class="tag">Voice Bundling</span>
+<span class="tag">Data Bundling</span>
+</div>
+<p>Pricing configuration, validation, revenue alignment and release execution.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Technology</div>
+<h2>Technical & Delivery Skills</h2>
+</div>
+<div class="skill-grid">
+
+<article class="skill">
+<h3>Enterprise Platforms</h3>
+<div class="tags">
+<span class="tag">Telecom OSS/BSS</span>
+<span class="tag">Amdocs BSS/OSS</span>
+<span class="tag">Amdocs CRM</span>
+<span class="tag">Salesforce CRM</span>
+<span class="tag">Salesforce CPQ</span>
+<span class="tag">Oracle CPQ</span>
+<span class="tag">Kenan FX</span>
+<span class="tag">CSGI WBMS</span>
+<span class="tag">CSGI Mediation</span>
+<span class="tag">iBill</span>
+<span class="tag">iView</span>
+<span class="tag">Cramer</span>
+<span class="tag">ServiceNow</span>
+</div>
+</article>
+
+<article class="skill">
+<h3>Program & Agile Delivery</h3>
+<div class="tags">
+<span class="tag">Agile Delivery</span>
+<span class="tag">Scrum</span>
+<span class="tag">SAFe</span>
+<span class="tag">PI Planning</span>
+<span class="tag">Release Governance</span>
+<span class="tag">Capacity Planning</span>
+<span class="tag">Risk Management</span>
+<span class="tag">Stakeholder Management</span>
+<span class="tag">Jira</span>
+<span class="tag">HP ALM</span>
+</div>
+</article>
+
+<article class="skill">
+<h3>Data, Analytics & Automation</h3>
+<div class="tags">
+<span class="tag">Oracle SQL</span>
+<span class="tag">MySQL</span>
+<span class="tag">SQL Server</span>
+<span class="tag">ETL / ELT Validation</span>
+<span class="tag">Reconciliation</span>
+<span class="tag">Power BI</span>
+<span class="tag">Tableau</span>
+<span class="tag">Data Migration</span>
+</div>
+</article>
+
+<article class="skill">
+<h3>Technical Foundations</h3>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">Linux</span>
+<span class="tag">Unix Shell Scripting</span>
+<span class="tag">REST APIs</span>
+<span class="tag">SOAP APIs</span>
+<span class="tag">Git</span>
+<span class="tag">CI/CD</span>
+<span class="tag">System Integration</span>
+</div>
+</article>
+
+<article class="skill">
+<h3>AI-Enabled Delivery</h3>
+<div class="tags">
+<span class="tag">Generative AI</span>
+<span class="tag">Knowledge-Grounded Agents</span>
+<span class="tag">Delivery Optimisation</span>
+<span class="tag">Automation Frameworks</span>
+<span class="tag">Validation Efficiency</span>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="domain">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Domain Knowledge</div>
+<h2>Telecom Architecture & Business Flow</h2>
+</div>
+<div class="domain-grid">
+<article class="domain"><h3>OSS/BSS Architecture</h3><p>Amdocs Unified BSS/OSS, Amdocs CRM, Salesforce CRM, Cramer and ServiceNow.</p></article>
+<article class="domain"><h3>Billing, Mediation & Rating</h3><p>CSGI Mediation and Charging, Kenan FX Billing, Amdocs Billing and iView.</p></article>
+<article class="domain"><h3>Products & Network Ecosystem</h3><p>IP Voice, Fixed and Mobile Connectivity, IoT, FTTH/FTTN, SD-WAN and submarine-cable networks.</p></article>
+<article class="domain"><h3>End-to-End Flow</h3><p>Order Capture → Mediation → Rating → Billing → Reconciliation → Invoicing.</p></article>
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Academic Foundation</div>
+<h2>Education</h2>
+<p>Academic development spanning Computer Science and advanced Data Science.</p>
+</div>
+<div class="edu-grid">
+<article class="edu-tile">
+<div class="edu-visual"><img src="Caltech.jpg" alt="Caltech logo"></div>
+<div class="edu-copy">
+<div class="edu-label">Postgraduate Education</div>
+<h3>Post Graduate Program in Data Science</h3>
+<h4>Caltech</h4>
+<p>2023 – 2024</p>
+</div>
+</article>
+<article class="edu-tile">
+<div class="edu-visual"><img src="bvpcoe_logo.jpg" alt="Bharati Vidyapeeth College of Engineering logo"></div>
+<div class="edu-copy">
+<div class="edu-label">Engineering</div>
+<h3>Bachelor of Technology in Computer Science</h3>
+<h4>Bharati Vidyapeeth College of Engineering, Pune</h4>
+<p>First Class with Distinction</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Professional Development</div>
+<h2>Professional Certifications</h2>
+<p>Credentials across Agile leadership, scaled delivery, software quality, process optimisation and data science.</p>
+</div>
+<div class="cert-grid">
+<article class="cert"><div class="cert-brand-stage"><img src="scrum_alliance_logo_CSM.jpg" alt="Scrum Alliance logo"></div><div class="cert-type">Agile Leadership</div><h3>Certified ScrumMaster®</h3><p>Scrum Alliance</p></article>
+<article class="cert"><div class="cert-brand-stage"><img src="scaled_agile_SAFE.jpg" alt="Scaled Agile logo"></div><div class="cert-type">Scaled Agile</div><h3>SAFe 6 Agilist</h3><p>Scaled Agile</p></article>
+<article class="cert"><div class="cert-brand-stage"><img src="istqb_logo.jpg" alt="ISTQB logo"></div><div class="cert-type">Software Quality</div><h3>ISTQB Certified Tester</h3><p>ISTQB</p></article>
+<article class="cert"><div class="cert-brand-stage"><img src="celonis_logo.jpg" alt="Celonis logo"></div><div class="cert-type">Process Optimisation</div><h3>Process Management Foundations</h3><p>Celonis</p></article>
+<article class="cert"><div class="cert-brand-stage"><img src="ibm_Python for Data Science.jpg" alt="IBM Python for Data Science logo"></div><div class="cert-type">Data & Technology</div><h3>Python for Data Science</h3><p>IBM</p></article>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="contact">
+<div class="kicker">Let's Connect</div>
+<h2>Delivering transformation through technology, automation and Agile.</h2>
+<p>Technical Project Management • Enterprise Transformation • Agile Delivery • Telecom OSS/BSS • Billing & Mediation • Data Migration • Automation • AI-Enabled Delivery</p>
+<div class="actions">
+<a class="btn primary" href="mailto:hemantkrshrma@gmail.com">Email Me</a>
+<a class="btn outline" href="https://www.linkedin.com/in/ihemantsharma/" target="_blank" rel="noopener">LinkedIn</a>
+
+<!-- CORRECTED RESUME DOWNLOAD LINK -->
+<a class="btn outline"
+   href="./Hemant_Sharma_Resume.docx"
+   download="Hemant_Sharma_Resume.docx">
+   Download Resume
+</a>
+
+</div>
+</div>
+</div>
+</section>
+
+<section class="project-references" id="project-references">
+<div class="container">
+<div class="kicker">Public Project References</div>
+<h2>External links related to programs and technology domains</h2>
+<p class="ref-intro">Selected public pages related to projects, platforms and product areas included in this portfolio. Each reference opens in a new tab.</p>
+
+<div class="reference-grid">
+<a class="reference-link" href="https://www.lightreading.com/finance/vodafone-portugal-picks-kenan" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Kenan Billing Upgrade</strong><span>Industry reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/news/newsroom/products/mobile-recording" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>NMR Architecture Upgrade</strong><span>Vodafone reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.csgi.com/products/network-monetization/mediation-and-activation" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>SSBS Decommissioning</strong><span>CSG reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/business/solutions/by-business-type/carrier-and-infrastructure-provider/submarine-and-terrestrial-cables/apollo" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Apollo Submarine Cable</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.co.uk/business/sme-business/small-business-advice/improve-billing-invoicing" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>iView Upgrade</strong><span>Vodafone UK reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/business/products/mobile-connectivity/managed-and-value-added-services/vodafone-red-flex" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Flex</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/business/products/iot-connectivity" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>IoT Reseller Platform</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://web.vodafone.com.eg/en/vodafone-red1" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Red Bundles</strong><span>Vodafone reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/business/products/mobile-connectivity/tariffs" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Enterprise Bundles</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/business/products/iot-connectivity/iot-global-and-local-sims/lpwa" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Vodafone Business LPWA</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/business/news-and-insights/white-papers/narrowband-iot-and-lte-machine-type-communications" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Narrowband IoT and LTE</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://www.vodafone.com/business/products/mobile-connectivity/device-as-a-service" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Device as a Service</strong><span>Vodafone Business reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+<a class="reference-link" href="https://onenet.vodafone.com/latest/uk/en/content/topics/cf/operator-console/operator-console-crm-integration" target="_blank" rel="noopener noreferrer"><span class="reference-copy"><strong>Salesforce & CPQ</strong><span>Vodafone OneNet reference</span></span><span class="reference-arrow" aria-hidden="true">↗</span></a>
+</div>
+</div>
+</section>
+
+<footer class="site-footer">
+© <span id="year"></span> विद्या ददाति विनयं विनयाद् याति पात्रताम्।
+पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम्॥
+</footer>
+
+<button class="top" id="top" aria-label="Back to top">↑</button>
+
 <script>
-"use strict";const year=document.getElementById("year"),nav=document.getElementById("nav"),progress=document.getElementById("progress"),topBtn=document.getElementById("top"),menu=document.getElementById("menu"),navlinks=document.getElementById("navlinks"),links=document.querySelectorAll(".navlinks a");year.textContent=new Date().getFullYear();menu.addEventListener("click",()=>navlinks.classList.toggle("open"));links.forEach(a=>a.addEventListener("click",()=>navlinks.classList.remove("open")));function onScroll(){const y=document.documentElement.scrollTop||document.body.scrollTop;const h=document.documentElement.scrollHeight-document.documentElement.clientHeight;progress.style.width=(h?y/h*100:0)+"%";nav.classList.toggle("scrolled",y>30);topBtn.classList.toggle("visible",y>500)}addEventListener("scroll",onScroll,{passive:true});onScroll();topBtn.addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));const reveal=document.querySelectorAll(".section-head,.about-copy,.strengths,.cap,.exp-summary,.entry,.program,.impact,.portfolio,.skill,.domain,.edu-tile,.cert,.contact,.reference-link");reveal.forEach((el,i)=>{el.classList.add("reveal");el.style.transitionDelay=Math.min(i%4,3)*65+"ms"});const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -35px"});reveal.forEach(el=>ro.observe(el));const counters=document.querySelectorAll(".counter");const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,target=+el.dataset.target,suffix=el.dataset.suffix||"",start=performance.now(),duration=1300;function update(now){const p=Math.min((now-start)/duration,1),v=Math.floor(target*(1-Math.pow(1-p,3)));el.textContent=v+suffix;if(p<1)requestAnimationFrame(update)}requestAnimationFrame(update);co.unobserve(el)}),{threshold:.6});counters.forEach(el=>co.observe(el));const sections=document.querySelectorAll("section[id],header[id]");const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;links.forEach(a=>{a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id)})}),{rootMargin:"-35% 0px -55%"});sections.forEach(s=>so.observe(s));
+"use strict";
+const year=document.getElementById("year"),
+nav=document.getElementById("nav"),
+progress=document.getElementById("progress"),
+topBtn=document.getElementById("top"),
+menu=document.getElementById("menu"),
+navlinks=document.getElementById("navlinks"),
+links=document.querySelectorAll(".navlinks a");
+
+year.textContent=new Date().getFullYear();
+
+menu.addEventListener("click",()=>navlinks.classList.toggle("open"));
+links.forEach(a=>a.addEventListener("click",()=>navlinks.classList.remove("open")));
+
+function onScroll(){
+const y=document.documentElement.scrollTop||document.body.scrollTop;
+const h=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+progress.style.width=(h?y/h*100:0)+"%";
+nav.classList.toggle("scrolled",y>30);
+topBtn.classList.toggle("visible",y>500);
+}
+
+addEventListener("scroll",onScroll,{passive:true});
+onScroll();
+
+topBtn.addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));
+
+const reveal=document.querySelectorAll(".section-head,.about-copy,.strengths,.cap,.exp-summary,.entry,.program,.impact,.portfolio,.skill,.domain,.edu-tile,.cert,.contact,.reference-link");
+
+reveal.forEach((el,i)=>{
+el.classList.add("reveal");
+el.style.transitionDelay=Math.min(i%4,3)*65+"ms";
+});
+
+const ro=new IntersectionObserver(es=>es.forEach(e=>{
+if(e.isIntersecting){
+e.target.classList.add("visible");
+ro.unobserve(e.target);
+}
+}),{threshold:.08,rootMargin:"0px 0px -35px"});
+
+reveal.forEach(el=>ro.observe(el));
+
+const counters=document.querySelectorAll(".counter");
+
+const co=new IntersectionObserver(es=>es.forEach(e=>{
+if(!e.isIntersecting)return;
+const el=e.target,
+target=+el.dataset.target,
+suffix=el.dataset.suffix||"",
+start=performance.now(),
+duration=1300;
+
+function update(now){
+const p=Math.min((now-start)/duration,1),
+v=Math.floor(target*(1-Math.pow(1-p,3)));
+el.textContent=v+suffix;
+if(p<1)requestAnimationFrame(update);
+}
+
+requestAnimationFrame(update);
+co.unobserve(el);
+}),{threshold:.6});
+
+counters.forEach(el=>co.observe(el));
+
+const sections=document.querySelectorAll("section[id],header[id]");
+
+const so=new IntersectionObserver(es=>es.forEach(e=>{
+if(!e.isIntersecting)return;
+links.forEach(a=>{
+a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id);
+});
+}),{rootMargin:"-35% 0px -55%"});
+
+sections.forEach(s=>so.observe(s));
 </script>
 </body>
 </html>
